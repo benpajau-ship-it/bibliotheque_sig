@@ -1,0 +1,324 @@
+{
+  "Gare": {
+    "x": 426,
+    "y": 570,
+    "width": 48,
+    "height": 48,
+    "pixelRatio": 2
+  },
+  "Cimetiere": {
+    "x": 880,
+    "y": 1220,
+    "width": 48,
+    "height": 48,
+    "pixelRatio": 2
+  },
+  "Aerodrome": {
+    "x": 544,
+    "y": 282,
+    "width": 90,
+    "height": 88,
+    "pixelRatio": 2
+  },
+  "Aeroport": {
+    "x": 454,
+    "y": 216,
+    "width": 88,
+    "height": 88,
+    "pixelRatio": 2
+  },
+  "Hopital": {
+    "x": 454,
+    "y": 306,
+    "width": 72,
+    "height": 72,
+    "pixelRatio": 2
+  },
+  "Sable": {
+    "x": 454,
+    "y": 852,
+    "width": 424,
+    "height": 280,
+    "pixelRatio": 2
+  },
+  "SableHumide": {
+    "x": 454,
+    "y": 1134,
+    "width": 424,
+    "height": 280,
+    "pixelRatio": 2
+  },
+  "Marais": {
+    "x": 544,
+    "y": 0,
+    "width": 424,
+    "height": 280,
+    "pixelRatio": 2
+  },
+  "MaraisSalant": {
+    "x": 0,
+    "y": 570,
+    "width": 424,
+    "height": 280,
+    "pixelRatio": 2
+  },
+  "RocherHydro": {
+    "x": 544,
+    "y": 494,
+    "width": 424,
+    "height": 280,
+    "pixelRatio": 2
+  },
+  "Glacier": {
+    "x": 544,
+    "y": 372,
+    "width": 304,
+    "height": 120,
+    "pixelRatio": 2
+  },
+  "Gravier": {
+    "x": 0,
+    "y": 0,
+    "width": 452,
+    "height": 568,
+    "pixelRatio": 2
+  },
+  "GravierSec": {
+    "x": 0,
+    "y": 852,
+    "width": 452,
+    "height": 568,
+    "pixelRatio": 2
+  },
+  "Localite": {
+    "x": 880,
+    "y": 1360,
+    "width": 48,
+    "height": 48,
+    "pixelRatio": 2
+  },
+  "Phare": {
+    "x": 880,
+    "y": 852,
+    "width": 50,
+    "height": 68,
+    "pixelRatio": 2
+  },
+  "Rien": {
+    "x": 648,
+    "y": 282,
+    "width": 88,
+    "height": 80,
+    "pixelRatio": 2
+  },
+  "Reservoir": {
+    "x": 880,
+    "y": 922,
+    "width": 84,
+    "height": 84,
+    "pixelRatio": 2
+  },
+  "Silo": {
+    "x": 880,
+    "y": 1134,
+    "width": 84,
+    "height": 84,
+    "pixelRatio": 2
+  },
+  "Pompage": {
+    "x": 880,
+    "y": 1080,
+    "width": 42,
+    "height": 42,
+    "pixelRatio": 2
+  },
+  "Balise": {
+    "x": 932,
+    "y": 852,
+    "width": 36,
+    "height": 56,
+    "pixelRatio": 2
+  },
+  "ConstrSpeciale": {
+    "x": 454,
+    "y": 380,
+    "width": 84,
+    "height": 84,
+    "pixelRatio": 2
+  },
+  "Ecluse": {
+    "x": 426,
+    "y": 694,
+    "width": 88,
+    "height": 80,
+    "pixelRatio": 2
+  },
+  "Feu": {
+    "x": 454,
+    "y": 90,
+    "width": 50,
+    "height": 50,
+    "pixelRatio": 2
+  },
+  "Eolienne": {
+    "x": 850,
+    "y": 372,
+    "width": 90,
+    "height": 88,
+    "pixelRatio": 2
+  },
+  "Barrage": {
+    "x": 880,
+    "y": 1270,
+    "width": 52,
+    "height": 88,
+    "pixelRatio": 2
+  },
+  "Metro": {
+    "x": 454,
+    "y": 0,
+    "width": 88,
+    "height": 88,
+    "pixelRatio": 2
+  },
+  "Barriere": {
+    "x": 426,
+    "y": 776,
+    "width": 36,
+    "height": 36,
+    "pixelRatio": 2
+  },
+  "Abri": {
+    "x": 454,
+    "y": 142,
+    "width": 70,
+    "height": 72,
+    "pixelRatio": 2
+  },
+  "Refugegard": {
+    "x": 880,
+    "y": 1008,
+    "width": 70,
+    "height": 70,
+    "pixelRatio": 2
+  },
+  "Refugenongard": {
+    "x": 426,
+    "y": 620,
+    "width": 78,
+    "height": 72,
+    "pixelRatio": 2
+  },
+  "cosmos_papier": {
+    "x": 0,
+    "y": 1420,
+    "width": 256,
+    "height": 256,
+    "pixelRatio": 2
+  },
+  "cosmos_foret": {
+    "x": 256,
+    "y": 1420,
+    "width": 256,
+    "height": 256,
+    "pixelRatio": 2
+  },
+  "cosmos_coniferes": {
+    "x": 512,
+    "y": 1420,
+    "width": 256,
+    "height": 256,
+    "pixelRatio": 2
+  },
+  "cosmos_feuillus": {
+    "x": 768,
+    "y": 1420,
+    "width": 256,
+    "height": 256,
+    "pixelRatio": 2
+  },
+  "cosmos_mixte": {
+    "x": 1024,
+    "y": 1420,
+    "width": 256,
+    "height": 256,
+    "pixelRatio": 2
+  },
+  "cosmos_peupliers": {
+    "x": 1280,
+    "y": 1420,
+    "width": 256,
+    "height": 256,
+    "pixelRatio": 2
+  },
+  "cosmos_ouvert": {
+    "x": 1536,
+    "y": 1420,
+    "width": 256,
+    "height": 256,
+    "pixelRatio": 2
+  },
+  "cosmos_lande": {
+    "x": 1792,
+    "y": 1420,
+    "width": 256,
+    "height": 256,
+    "pixelRatio": 2
+  },
+  "cosmos_verger": {
+    "x": 0,
+    "y": 1676,
+    "width": 256,
+    "height": 256,
+    "pixelRatio": 2
+  },
+  "cosmos_vigne": {
+    "x": 256,
+    "y": 1676,
+    "width": 256,
+    "height": 256,
+    "pixelRatio": 2
+  },
+  "cosmos_marais": {
+    "x": 512,
+    "y": 1676,
+    "width": 256,
+    "height": 256,
+    "pixelRatio": 2
+  },
+  "cosmos_eau": {
+    "x": 768,
+    "y": 1676,
+    "width": 256,
+    "height": 256,
+    "pixelRatio": 2
+  },
+  "cosmos_urbain": {
+    "x": 1024,
+    "y": 1676,
+    "width": 256,
+    "height": 256,
+    "pixelRatio": 2
+  },
+  "cosmos_medaille": {
+    "x": 1280,
+    "y": 1676,
+    "width": 256,
+    "height": 256,
+    "pixelRatio": 2
+  },
+  "cosmos_bourg": {
+    "x": 1536,
+    "y": 1676,
+    "width": 256,
+    "height": 256,
+    "pixelRatio": 2
+  },
+  "cosmos_hameau": {
+    "x": 1792,
+    "y": 1676,
+    "width": 256,
+    "height": 256,
+    "pixelRatio": 2
+  }
+}
